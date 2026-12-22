@@ -4,7 +4,7 @@ project:
   
 website:
   announcement:
-    content: "Courses are being developped for Spring 2027. Some links may be broken."
+    content: "Courses are being developed for Spring 2027. Some links may be broken."
     type: info
   title: "Staturn Courses"
   navbar:
