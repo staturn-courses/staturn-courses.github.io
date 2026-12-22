@@ -22,25 +22,7 @@ Welcome! I teach statistics at the University of Nebraska–Lincoln, with an emp
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-4}
 
-::: {.card .text-center}
-
-![](icon-218.png){width=175 fig-align="center" .mt-3}
-
-::: {.card-body}
-
-[STAT 218](https://staturn-courses.github.io/stat-218)
-
-Introduction to Statistics
-
-
-
-:::
-
-:::
-
-:::
 
 
 ::: {.g-col-12 .g-col-md-4}
@@ -54,6 +36,26 @@ Introduction to Statistics
 [STAT 380](https://staturn-courses.github.io/stat-380)
 
 Statistics and Applications
+
+:::
+
+:::
+
+:::
+
+::: {.g-col-12 .g-col-md-4}
+
+::: {.card .text-center}
+
+![](icon251.png){width=175 fig-align="center" .mt-3}
+
+::: {.card-body}
+
+[STAT 251](https://staturn-courses.github.io/stat-251)
+
+Statistical Computing I: Data Wrangling
+
+
 
 :::
 

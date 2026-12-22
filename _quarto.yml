@@ -3,6 +3,9 @@ project:
   output-dir: docs
   
 website:
+  announcement:
+    content: "Courses are being developped for Spring 2027. Some links may be broken."
+    type: info
   title: "Staturn Courses"
   navbar:
     left:
